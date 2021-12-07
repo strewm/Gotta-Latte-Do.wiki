@@ -1,11 +1,13 @@
-### New Account creation, log in, log out
+# MVP List
+
+### 1. New Account creation, log in, log out
 * Users can create an account
 * Users can log in and log out
 * Make certain features only usable to logged in users
 * Logged in users are redirected to their tasks/lists or profile page*
 * Logged out users are redirected to home page
 
-### Create Lists
+### 2. Create Lists
 * User can create lists which store tasks (assigned to the user)
 * User can edit lists
 * User can Share list, add to favorites, archive lists
@@ -15,22 +17,22 @@
 * Create contact list
 
 
-### Create Tasks
+### 3. Create Tasks
 * User can create, edit, and delete tasks
 * Retrieve Tasks
 * Users can comment on tasks
 * Tasks can have a completed/non completed, start/end date, created date
 
 
-### Search
+### 4. Search
 * User can search for specific tasks/lists/other users
 
 # BONUS
 
-### Smart Lists
+### 5. Smart Lists
 * Organizes tasks into a list based on search parameters
 
-### Subtasks
+### 6. Subtasks
 * For some reason you can make tasks of tasks
 
 
