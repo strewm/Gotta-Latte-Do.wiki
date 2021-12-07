@@ -1,8 +1,8 @@
 # Welcome to the Got-A-Latte-Do wiki!
 
-This example will be based off of [Remember the Milk](https://www.rememberthemilk.com/).
+This example will be based off of [Got A Latte Do](https://www.rememberthemilk.com/).
 
-Remember the Bootcamp is a smart to-do app that organizes user tasks, and allows for interactivity on tasks between users.
+Got A Latte Do is a smart to-do app that organizes user tasks, and allows for interactivity on tasks between users.
 
 ## [Feature List](https://github.com/strewm/Remember-the-Bootcamp/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product (MVP)
