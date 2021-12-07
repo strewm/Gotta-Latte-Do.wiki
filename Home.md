@@ -7,7 +7,7 @@ Got A Latte Do is a smart to-do app that organizes user tasks, and allows for in
 ## [Feature List](https://github.com/strewm/Got-a-Latte-Do/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product (MVP)
 
-## [User Stories + Acceptance Criteria](https://github.com/strewm/Remember-the-Bootcamp/wiki/User-Stories)
+## [User Stories + Acceptance Criteria](https://github.com/strewm/Got-a-Latte-Do/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
 ## Database Schema
