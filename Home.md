@@ -1,4 +1,4 @@
-# Welcome to the Remember-the-Bootcamp wiki!
+# Welcome to the Got-A-Latte-Do wiki!
 
 This example will be based off of [Remember the Milk](https://www.rememberthemilk.com/).
 
