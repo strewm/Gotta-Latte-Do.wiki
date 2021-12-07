@@ -29,3 +29,34 @@
 		 * I can log out of my account and be redirected to the homepage.
 			 * So that I can easily log out to keep my information secure.
 
+# Latte Tasks
+
+### Lists
+
+ - As a logged in user, I would like to be able to create tasks
+     - When I'm on the ```#lists``` page:
+         - So that I can add tasks to my list.
+
+ - As a logged in user, I would like to be able to create tasks
+      - When I'm on the ```#lists``` page:
+           * So that I know what tasks I have.
+           
+ - As a logged in user, I would like to have an inbox 
+     * So that I can see tasks that have been given to me and interact with other users.
+     
+ - As a logged in user, I would like to have a navigation bar. 
+      * With an optional inbox side menu, a search bar, notifications, and to edit my profile so that the website is easier to navigate
+
+ - As a logged in user, I want to be able to see my due tasks.
+    * When I'm on the ```#tasks``` page:
+        * I would like to edit tasks, delete tasks, mark tasks as completed, make notes that my contacts can see, and give tasks to my contacts.
+- As a logged in user, I want to be able to see my contacts.
+    * When I'm on the ```#contacts``` page:
+        * I would like to be able to add contacts, remove contacts, and add to favorites.
+            * I would like to have a dropdown menu for my contacts.
+- As a logged in user, I want to be able to see each contact.
+    * When I'm on the ```#:contact``` page:
+       * I would like to be able to see all of their tasks, and be able to add a task for them.
+
+
+
