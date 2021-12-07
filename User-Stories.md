@@ -3,16 +3,16 @@
 
 ### Sign up
 As an unregistered user, I want to be able to sign up for a website via the sign up link
-when I'm on that sign up page, I would like to add my first name, last name, email, username, and password
-I would like the website to log me in upon a successful completion. 
-When I enter invalid information in the signup form, I would like the website to inform me of the validations I failed to pass
-and repopulate the form with the valid entries except my password.
+    * When I'm on that sign up page, I would like to add my first name, last name, email, username, and password
+        * I would like the website to log me in upon a successful completion. 
+            * When I enter invalid information in the signup form, I would like the website to inform me of the validations I failed to pass
+            and repopulate the form with the valid entries except my password.
 
 ### Login
 As a registered user, I would like to be able to login via the login form.
-When I'm on the login page
-    * I would like to enter my username and password
-    * I would like the website to log me in
+    * When I'm on the login page
+        * I would like to enter my username and password
+            * I would like the website to log me in
 As a registered user using invalid data
     * I would like the website to inform me of the validations I failed to pass and repopulate the form with valid entries except my password
 
