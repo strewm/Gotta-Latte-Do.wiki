@@ -1,2 +1,24 @@
+### New Account creation, log in, log out
+* Users can create an account
+* Users can log in and log out
+* Make certain features only usable to logged in users
+* Logged in users are redirected to their tasks/lists or profile page*
+* Logged out users are redirected to home page
+
+### Create Lists
+* User can create lists which store tasks (assigned to the user)
+* User can edit lists
+* Displays how many tasks are in a list, completed/non completed
+
+
 ### Create Tasks
-* Create a task
+* User can create, edit, and delete tasks
+* Retrieve Tasks
+* Tasks can have a completed/non completed, start/end date, created date
+
+### Search
+User can search for specific tasks/lists/other users
+
+
+
+
