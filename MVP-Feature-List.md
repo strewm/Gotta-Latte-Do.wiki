@@ -8,17 +8,30 @@
 ### Create Lists
 * User can create lists which store tasks (assigned to the user)
 * User can edit lists
-* Displays how many tasks are in a list, completed/non completed
+* User can Share list, add to favorites, archive lists
+* Displays how many tasks are in a list, completed/non completed, list summary
+* User can delete lists
+* Lists can be organized by due date, list category, amount of tasks completed
+* Create contact list
 
 
 ### Create Tasks
 * User can create, edit, and delete tasks
 * Retrieve Tasks
+* Users can comment on tasks
 * Tasks can have a completed/non completed, start/end date, created date
 
-### Search
-User can search for specific tasks/lists/other users
 
+### Search
+* User can search for specific tasks/lists/other users
+
+# BONUS
+
+### Smart Lists
+* Organizes tasks into a list based on search parameters
+
+### Subtasks
+* For some reason you can make tasks of tasks
 
 
 
