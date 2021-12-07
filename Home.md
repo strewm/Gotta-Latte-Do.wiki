@@ -7,7 +7,7 @@ This example will be based off of [Remember the Milk](https://www.rememberthemil
 
 
 
-## User Stories and Acceptance Criteria
+## [User Stories + Acceptance Criteria](https://github.com/strewm/Remember-the-Bootbamp/wiki/User-Stories)
 
 
 
