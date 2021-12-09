@@ -19,18 +19,21 @@
 ## 3. Create Tasks
 * User can create, edit, and delete tasks
 * Retrieve Tasks
-* Users can comment on tasks
 * Tasks can have a completed/non completed, start/end date, created date
 
-## 4. Search
+## 4. Create Comments
+* User can create, edit, and delete comments on specific tasks
+* Users can see comments from other users on shared tasks
+
+## 5. Search
 * User can search for specific tasks/lists/other users
 
 # BONUS
 
-## 5. Smart Lists
+## 6. Smart Lists
 * Organizes tasks into a list based on search parameters
 
-## 6. Subtasks
+## 7. Subtasks
 * For some reason you can make tasks of tasks
 
 
