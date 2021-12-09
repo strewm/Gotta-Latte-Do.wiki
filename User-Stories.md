@@ -47,7 +47,7 @@
 - As a logged in user, I would like to be able to edit my profile
     * So that I can choose different color themes, upgrade to Espress-pro, and change my user information
 
-- As a logged in user, I would like to be able to see notifications
+- As a logged in user, I would like to be able to see a notification message
     * So that I know when I have been given a task by a contact
 
 - As a logged in user, I want to be able to see my contacts.
