@@ -31,9 +31,9 @@
 			 * So that I can easily log out to keep my information secure.
 
 # Latte Tasks
-### Tasks
+### Tasks (CRUD)
 
-### Lists
+### Lists (CRUD)
 
  - As a logged in user, I would like to be able to create tasks
      - When I'm on the ```#lists``` page:
