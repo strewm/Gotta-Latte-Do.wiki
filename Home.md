@@ -2,7 +2,7 @@
 
 This example will be based off of [Remember the Milk](https://www.rememberthemilk.com/).
 
-**_Gotta Latte Do_** is a smart to-do app that organizes user tasks, and allows for interactivity on tasks between users.
+**Gotta Latte Do** is a smart to-do app that organizes user tasks, and allows for interactivity on tasks between users.
 
 ## [Feature List](https://github.com/strewm/Gotta-Latte-Do/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product (MVP)
