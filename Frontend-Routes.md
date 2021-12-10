@@ -23,3 +23,11 @@ If user is not logged in, the user login and sign up buttons will display on a s
   * `GET /`
   * `GET /log-out`
 
+### API Routes on `/`
+  * `POST /tasks`
+  * `DELETE /tasks/:id`
+  * `POST /lists`
+  * `DELETE /lists`
+  * `POST /comments`
+  * `DELETE /comment/:id`
+
