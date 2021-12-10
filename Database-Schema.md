@@ -60,7 +60,7 @@
 * `taskId` references `tasks` table
 * `listId` references `lists` table
 
-# Contacts
+# Contacts (join)
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
