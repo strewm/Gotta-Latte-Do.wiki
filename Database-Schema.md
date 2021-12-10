@@ -20,8 +20,8 @@
 | created-at	| datetime	| not null  |
 | updated-at	| datetime	| not null  |
 
-• `userId` references `users` table
-• `givenTo` references `users` table
+* `userId` references `users` table
+* `givenTo` references `users` table
 
 # Lists
 | Column Name   | Data Type     | Details |
@@ -33,7 +33,7 @@
 | created_at	| datetime	| not null  |
 | updated-at	| datetime	| not null  |
 
-• `userId` references `users` table
+* `userId` references `users` table
 
 # Comments
 | Column Name   | Data Type     | Details |
@@ -45,8 +45,8 @@
 | created_at	| datetime	| not null  |
 | updated-at	| datetime	| not null  |
 
-• `userId` references `users` table
-• `taskId` references `tasks` table
+* `userId` references `users` table
+* `taskId` references `tasks` table
 
 # TasksLists (join)
 | Column Name   | Data Type     | Details |
@@ -57,8 +57,8 @@
 | created_at	| datetime	| not null  |
 | updated-at	| datetime	| not null  |
 
-• `taskId` references `tasks` table
-• `listId` references `lists` table
+* `taskId` references `tasks` table
+* `listId` references `lists` table
 
 # Contacts
 | Column Name   | Data Type     | Details |
@@ -69,7 +69,7 @@
 | created-at	| datetime	| not null  |
 | updated-at	| datetime	| not null  |
 
-• `userId` references `users` table
-• `contactId` references `users` table
+* `userId` references `users` table
+* `contactId` references `users` table
 
 
