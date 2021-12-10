@@ -16,47 +16,60 @@
 | description   | text          | not null  |
 | isCompleted   | boolean       | default false  |
 | dueDate       | datetime      | default never |
+| givenTo       | integer       | not null, foreign key  | 
 | created-at	| datetime	| not null  |
 | updated-at	| datetime	| not null  |
 
 • `userId` references `users` table
+• `givenTo` references `users` table
 
-# Users
+# Lists
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
-| email         | string        | not null, unique  | 
-| username      | string(50)    | not null, unique  |
-| hashedPassword | string       | not null  |
+| userId        | integer       | not null, foreign key  | 
+| title         | string(50)    | not null  |
+| isFavorite    | boolean       | default false  |
 | created_at	| datetime	| not null  |
 | updated-at	| datetime	| not null  |
 
-# Users
+• `userId` references `users` table
+
+# Comments
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
-| email         | string        | not null, unique  | 
-| username      | string(50)    | not null, unique  |
-| hashedPassword | string       | not null  |
+| userId        | integer       | not null, foreign key  | 
+| taskId        | integer       | not null, foreign key  | 
+| message       | text          | not null  | 
 | created_at	| datetime	| not null  |
 | updated-at	| datetime	| not null  |
 
-# Users
+• `userId` references `users` table
+• `taskId` references `tasks` table
+
+# TasksLists (join)
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
-| email         | string        | not null, unique  | 
-| username      | string(50)    | not null, unique  |
-| hashedPassword | string       | not null  |
+| taskId        | integer       | not null, foreign key  | 
+| listId        | integer       | not null, foreign key  | 
 | created_at	| datetime	| not null  |
 | updated-at	| datetime	| not null  |
 
-# Users
+• `taskId` references `tasks` table
+• `listId` references `lists` table
+
+# Contacts
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key  | 
-| email         | string        | not null, unique  | 
-| username      | string(50)    | not null, unique  |
-| hashedPassword | string       | not null  |
-| created_at	| datetime	| not null  |
+| userId        | integer       | not null, foreign key  | 
+| contactId     | integer       | not null, foreign key  | 
+| created-at	| datetime	| not null  |
 | updated-at	| datetime	| not null  |
+
+• `userId` references `users` table
+• `contactId` references `users` table
+
+
