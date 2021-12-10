@@ -12,7 +12,7 @@ List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema](https://github.com/strewm/Gotta-Latte-Do/wiki/Database-Schema)
 
-## API Documentation
+## [API Documentation](https://github.com/strewm/Gotta-Latte-Do/wiki/API-Documentation)
 
 ## Frontend Routes
 
