@@ -1,6 +1,6 @@
 # Welcome to the Gotta-Latte-Do wiki!
 
-This example will be based off of [Gotta Latte Do](https://www.rememberthemilk.com/).
+This example will be based off of [Remember the Milk](https://www.rememberthemilk.com/).
 
 Gotta Latte Do is a smart to-do app that organizes user tasks, and allows for interactivity on tasks between users.
 
