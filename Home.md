@@ -10,7 +10,7 @@ List of features needed for the minimum viable product (MVP)
 ## [User Stories + Acceptance Criteria](https://github.com/strewm/Gotta-Latte-Do/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
-## Database Schema
+## [Database Schema](https://github.com/strewm/Gotta-Latte-Do/wiki/Database-Schema)
 
 ## API Documentation
 
