@@ -18,6 +18,7 @@
 | dueDate       | datetime      | default never |
 | created-at	| datetime	| not null  |
 | updated-at	| datetime	| not null  |
+
 • `userId` references `users` table
 
 # Users
