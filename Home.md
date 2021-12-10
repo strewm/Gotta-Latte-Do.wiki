@@ -14,6 +14,6 @@ List of user stories for each feature and their respective acceptance criteria
 
 ## [API Documentation](https://github.com/strewm/Gotta-Latte-Do/wiki/API-Documentation)
 
-## Frontend Routes
+## [Frontend Routes](https://github.com/strewm/Gotta-Latte-Do/wiki/Frontend-Routes)
 
 
