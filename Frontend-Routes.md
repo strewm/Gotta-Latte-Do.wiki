@@ -27,7 +27,7 @@ If the user IS logged in, the user will see a list of all of their tasks, a log-
   * `GET /app`
   * `POST /log-out`
 
-### API Routes on `/`
+### API Routes on `/app`
   * `POST /tasks`
   * `DELETE /tasks/:id`
   * `POST /lists`
