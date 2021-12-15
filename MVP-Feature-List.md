@@ -19,7 +19,7 @@
 ## 3. Create Tasks
 * User can create, edit, and delete tasks
 * Retrieve Tasks
-* Tasks can have a completed/non completed, start/end date, created date
+* Tasks can have a completed/non completed, due date, created date
 
 ## 4. Create Comments
 * User can create, edit, and delete comments on specific tasks
