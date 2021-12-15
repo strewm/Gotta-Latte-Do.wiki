@@ -10,7 +10,6 @@
 ## 2. Create Lists
 * User can create lists which store tasks (assigned to the user)
 * User can edit lists
-* User can Share list, add to favorites, archive lists
 * Displays how many tasks are in a list, completed/non completed, list summary
 * User can delete lists
 * Lists can be organized by due date, list category, amount of tasks completed
