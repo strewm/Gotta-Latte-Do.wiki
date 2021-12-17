@@ -16,8 +16,8 @@
 
 ## 3. Create Tasks
 * User can create, edit, and delete tasks
-* Retrieve Tasks
-* Tasks can have a completed/non completed, due date, created date
+* User can retrieve all tasks and filter tasks based on different requirements (due date, contacts, complete/incomplete)
+* Tasks can have a completed/non completed marker as well as a due date
 
 ## 4. Create Comments
 * User can create, edit, and delete comments on specific tasks
