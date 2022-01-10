@@ -1,8 +1,6 @@
 # User-facing routes
 
-## `/login`
-
-### Log in page
+### `/login`
 
 This page displays a login form with email and password
 
