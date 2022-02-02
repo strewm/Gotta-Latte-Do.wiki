@@ -1,3 +1,5 @@
+![](https://cdn.discordapp.com/attachments/834283703039033359/938232852221411348/splittabilldbschema.JPG)
+
 # Users
 | Column Name   | Data Type     | Details |
 | ------------- | ------------- | ------------- |
